@@ -1,4 +1,4 @@
-# Welcome to the avengers-curso wiki! #
+[Escribame aqui](Instalaciones)# Welcome to the avengers-curso wiki! #
 
 Hola mundo
 
